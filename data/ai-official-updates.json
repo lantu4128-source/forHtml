@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-15T20:21:43.874Z",
-  "date": "2026-12-15",
+  "updatedAt": "2026-12-16T12:27:53.618Z",
+  "date": "2026-12-16",
   "tools": [
     {
       "id": "doubao",
       "name": "豆包",
       "officialUrl": "https://www.doubao.com/",
-      "lastCheckedAt": "2026-12-15T20:21:36.026Z",
+      "lastCheckedAt": "2026-12-16T12:27:43.596Z",
       "lastSuccessAt": "2026-04-01T10:00:00+08:00",
       "lastError": "",
       "isNew": false,
@@ -28,7 +28,7 @@
       "id": "yuanqi",
       "name": "腾讯元器",
       "officialUrl": "https://yuanqi.tencent.com/changelog/product-changelog",
-      "lastCheckedAt": "2026-12-15T20:21:38.244Z",
+      "lastCheckedAt": "2026-12-16T12:27:45.986Z",
       "lastSuccessAt": "2026-04-01T10:00:00+08:00",
       "lastError": "",
       "isNew": false,
@@ -48,17 +48,17 @@
       "id": "deepseek",
       "name": "DeepSeek",
       "officialUrl": "https://api-docs.deepseek.com/zh-cn/updates",
-      "lastCheckedAt": "2026-12-15T20:21:39.373Z",
-      "lastSuccessAt": "2026-12-15T20:21:39.373Z",
+      "lastCheckedAt": "2026-12-16T12:27:48.184Z",
+      "lastSuccessAt": "2026-12-16T12:27:48.184Z",
       "lastError": "",
       "isNew": true,
       "items": [
         {
-          "title": "<script src=\"/zh-cn/assets/js/runtime~main.ffa7350d.js\" defer=\"defer\"></script>",
+          "title": "<script src=\"/zh-cn/assets/js/runtime~main.eea94d66.js\" defer=\"defer\"></script>",
           "date": "2026-12-14",
           "link": "https://api-docs.deepseek.com/zh-cn/updates",
           "highlights": [
-            "<script src=\"/zh-cn/assets/js/runtime~main.ffa7350d.js\" defer=\"defer\"></script>"
+            "<script src=\"/zh-cn/assets/js/runtime~main.eea94d66.js\" defer=\"defer\"></script>"
           ]
         },
         {
@@ -103,7 +103,7 @@
       "id": "coze-dev",
       "name": "扣子开发平台",
       "officialUrl": "https://www.coze.cn/open/docs/developer_guides/changelog",
-      "lastCheckedAt": "2026-12-15T20:21:41.212Z",
+      "lastCheckedAt": "2026-12-16T12:27:49.479Z",
       "lastSuccessAt": "2026-04-01T10:00:00+08:00",
       "lastError": "",
       "isNew": false,
@@ -123,7 +123,7 @@
       "id": "coze",
       "name": "扣子",
       "officialUrl": "https://www.coze.cn/",
-      "lastCheckedAt": "2026-12-15T20:21:41.631Z",
+      "lastCheckedAt": "2026-12-16T12:27:49.852Z",
       "lastSuccessAt": "2026-04-01T10:00:00+08:00",
       "lastError": "",
       "isNew": false,
@@ -145,8 +145,8 @@
       "id": "jimeng",
       "name": "即梦",
       "officialUrl": "https://jimeng.jianying.com/",
-      "lastCheckedAt": "2026-12-15T20:21:42.958Z",
-      "lastSuccessAt": "2026-12-15T20:21:42.958Z",
+      "lastCheckedAt": "2026-12-16T12:27:52.643Z",
+      "lastSuccessAt": "2026-12-16T12:27:52.643Z",
       "lastError": "",
       "isNew": false,
       "items": [
@@ -174,7 +174,7 @@
       "id": "kling",
       "name": "可灵",
       "officialUrl": "https://klingai.com/",
-      "lastCheckedAt": "2026-12-15T20:21:43.874Z",
+      "lastCheckedAt": "2026-12-16T12:27:53.618Z",
       "lastSuccessAt": "2026-04-01T10:00:00+08:00",
       "lastError": "",
       "isNew": false,
